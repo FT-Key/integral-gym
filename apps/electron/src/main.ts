@@ -7,11 +7,6 @@ const isDev = !app.isPackaged;
 
 let mainWindow: BrowserWindow | null = null;
 
-async function startBackend(): Promise<number> {
-  const { createServer } = await import('@integral-gym/backend/src/main.ts');
-  return 3001;
-}
-
 function createWindow() {
   mainWindow = new BrowserWindow({
     width: 1280,
