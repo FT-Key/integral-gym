@@ -8,15 +8,17 @@
 
 ## History (últimas US)
 
-_Ninguna US ha sido trabajada aún._
+| US | Nombre | Estado | Rama |
+|---|--------|--------|------|
+| US-001 | Configurar monorepo con npm workspaces | ✅ Done | feat/US-001 |
 
 ## Progreso General
 
 | Estado | Cantidad |
 |--------|----------|
-| Pendiente | 42 |
+| Pendiente | 41 |
 | En Progreso | 0 |
-| Completada | 0 |
+| Completada | 1 |
 | Cancelada | 0 |
 | **Total** | **42** |
 
@@ -24,7 +26,7 @@ _Ninguna US ha sido trabajada aún._
 
 | Sprint | US | Pendientes | En Progreso | Completadas |
 |--------|----|-----------|-------------|-------------|
-| 1 — Config + Auth | US-001–006 | 6 | 0 | 0 |
+| 1 — Config + Auth | US-001–006 | 5 | 0 | 1 |
 | 2 — Clientes + Membresías | US-007–010 | 4 | 0 | 0 |
 | 3 — Pagos | US-011–012 | 2 | 0 | 0 |
 | 4 — Asistencias + Biometría | US-013–016 | 4 | 0 | 0 |

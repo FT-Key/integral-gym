@@ -54,8 +54,8 @@ export const MODULES = [
 
 export type Module = (typeof MODULES)[number];
 
-export const PERMISSIONS: `${Module}_${'read' | 'write' | 'delete' | 'admin'}`[] = (
+export const PERMISSIONS = (
   MODULES as readonly string[]
 ).flatMap((m) =>
   (['read', 'write', 'delete', 'admin'] as const).map((a) => `${m}_${a}` as const),
-);
+) as `${Module}_${'read' | 'write' | 'delete' | 'admin'}`[];
